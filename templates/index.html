@@ -1,0 +1,85 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}?v=4" />
+    <title>Document</title>
+  </head>
+  <style>
+    /* Сброс базовых стилей */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Фон и базовая настройка страницы */
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #74ebd5 0%, #acb6e5 100%);
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* Контейнер для ссылок */
+    .links-container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    /* Стили для всех ссылок-кнопок */
+    a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      font-size: 20px;
+      padding: 20px 40px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.2);
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+      backdrop-filter: blur(10px);
+    }
+
+    /* Эффект при наведении */
+    a:hover {
+      background: rgba(0, 123, 255, 0.8);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+      transform: translateY(-5px) scale(1.05);
+    }
+
+    /* Эффект при нажатии */
+    a:active {
+      transform: translateY(0px) scale(0.98);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Анимация появления */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    a {
+      animation: fadeInUp 0.6s ease forwards;
+    }
+  </style>
+  <body>
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'todoapp' %}">Todo App</a>
+  </body>
+</html>
