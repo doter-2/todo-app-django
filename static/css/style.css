@@ -1,0 +1,153 @@
+/* ===== BODY ===== */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(to right, #0b0c23, #1a1b4f);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== ЗАГОЛОВОК ===== */
+.title {
+  margin-top: 60px;
+  text-align: center;
+  color: #fff;
+  font-size: 36px;
+  letter-spacing: 2px;
+}
+
+/* ===== ФОРМА ===== */
+.form {
+  width: 420px;
+  padding: 25px;
+  border-radius: 25px;
+  background: linear-gradient(
+    135deg,
+    #ff4d4d,
+    #ff9900,
+    #ffee00,
+    #33cc33,
+    #3399ff,
+    #9933ff
+  );
+  background-size: 400% 400%;
+  animation: rainbow 12s ease infinite;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.form:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== АНИМАЦИЯ ===== */
+@keyframes rainbow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ===== INPUT ===== */
+.content-input {
+  width: 100%;
+  height: 45px;
+  margin-bottom: 15px;
+  padding: 0 15px;
+  border-radius: 20px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.content-input:focus {
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+  transform: scale(1.03);
+}
+
+.form-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.form-btn:hover {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.list {
+  width: 420px;
+  margin-top: 25px;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  margin-bottom: 12px;
+  padding: 12px 18px;
+  border-radius: 20px;
+  backdrop-filter: blur(5px);
+  transition: 0.3s ease;
+}
+
+.item:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-3px);
+}
+
+.btn-delete,
+.btn-edit {
+  border: none;
+  padding: 6px 12px;
+  margin-left: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.btn-delete {
+  background: #ff4d4d;
+  color: #fff;
+}
+
+.btn-delete:hover {
+  background: #cc0000;
+}
+
+.btn-edit {
+  background: #3399ff;
+  color: #fff;
+}
+
+.btn-edit:hover {
+  background: #0066cc;
+}
+
+.items {
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+  opacity: 0.7;
+}
